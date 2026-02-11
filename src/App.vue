@@ -1,11 +1,15 @@
-<script setup></script>
+<script setup>
+import { RouterView } from 'vue-router'
+import AppFooter from './layouts/AppFooter.vue';
+import AppNavbar from './layouts/AppNavbar.vue';
+</script>
 
 <template>
-  <h1 class="text-4xl text-red-500">You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <AppNavbar />
+  <main class="min-h-screen max-w-7xl mx-auto py-5">
+    <RouterView />
+  </main>
+  <AppFooter />
 </template>
 
 <style scoped></style>

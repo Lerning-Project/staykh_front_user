@@ -9,10 +9,10 @@ import { library } from '@fortawesome/fontawesome-svg-core'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
 
 /* import specific icons */
-import { faUser, faBars } from '@fortawesome/free-solid-svg-icons'
+import { faUser, faBars, faHotel, faPhone, faEnvelope, faMagnifyingGlass, faCalendarDays, faUserGroup, faLocationDot, faStar, faBed, faWifi, faArrowLeft } from '@fortawesome/free-solid-svg-icons'
 
 /* add icons to the library */
-library.add(faUser, faBars)
+library.add(faUser, faBars, faHotel, faPhone, faEnvelope, faMagnifyingGlass, faCalendarDays, faUserGroup, faLocationDot, faStar, faBed, faWifi, faArrowLeft)
 
 import App from './App.vue'
 import router from './router'
